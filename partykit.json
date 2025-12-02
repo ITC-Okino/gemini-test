@@ -1,0 +1,6 @@
+{
+  "$schema": "https://www.partykit.io/schema.json",
+  "name": "machipo-app-partykit-0a452cbb0353171c024031f3eada8dd6",
+  "main": "party/index.ts",
+  "compatibilityDate": "2024-11-27"
+}

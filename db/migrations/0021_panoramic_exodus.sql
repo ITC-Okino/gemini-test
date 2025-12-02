@@ -1,0 +1,1 @@
+ALTER TABLE `MerchantCoupon` ADD `publishedChangedAt` integer;

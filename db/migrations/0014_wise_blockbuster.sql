@@ -1,0 +1,1 @@
+ALTER TABLE `UserPersonalization` DROP COLUMN `numberOfChildren`;

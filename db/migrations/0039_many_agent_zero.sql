@@ -1,0 +1,1 @@
+ALTER TABLE `PointReward` ADD `rejectionReason` text;

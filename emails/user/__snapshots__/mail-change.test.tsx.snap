@@ -1,0 +1,116 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`mail-change.test.tsx > mail-change.test.tsx 1`] = `
+"<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html dir="ltr" lang="ja">
+  <head>
+    <meta content="text/html; charset=UTF-8" http-equiv="Content-Type" />
+    <meta name="x-apple-disable-message-reformatting" />
+    <title>【まちポ】メールアドレスの変更について</title>
+    <meta name="color-scheme" content="light only" />
+    <meta name="supported-color-schemes" content="light only" />
+  </head>
+  <body>
+    <!--$-->
+    <table
+      align="center"
+      width="100%"
+      border="0"
+      cellpadding="0"
+      cellspacing="0"
+      role="presentation"
+      style="max-width:37.5em">
+      <tbody>
+        <tr style="width:100%">
+          <td>
+            <h1
+              style="font-size:24px;font-weight:600;line-height:1.6;margin:60px 0 30px 0">
+              メールアドレスの変更を完了してください
+            </h1>
+            <p
+              style="font-size:16px;line-height:1.6;margin-bottom:16px;margin-top:16px;font-weight:300;margin:30px 0 30px 0">
+              テスト太郎<!-- -->
+              様
+            </p>
+            <p
+              style="font-size:16px;line-height:1.6;margin-bottom:16px;margin-top:16px;font-weight:300;margin:30px 0 20px 0">
+              まちポ<!-- -->をご利用いただき、ありがとうございます。<br />ご登録のメールアドレスを<span
+                style="font-weight:bold;margin:0 4px"
+                >mailchange@example.com</span
+              >に変更する申請を受け付けました。
+            </p>
+            <p
+              style="font-size:16px;line-height:1.6;margin-bottom:16px;margin-top:16px;font-weight:300;margin:20px 0 20px 0">
+              メールアドレスの変更を完了するためには、以下のURLにアクセスしてください。
+            </p>
+            <a
+              href="http://localhost:3000/mail-change"
+              style="line-height:1.6;text-decoration:none;display:inline-flex;max-width:100%;mso-padding-alt:0px;font-size:16px;font-weight:300;align-items:center;justify-content:center;background-color:#000;color:#fff;padding:12px 32px 12px 32px;border-radius:6px;margin:0 0 10px 0"
+              target="_blank"
+              ><span
+                ><!--[if mso]><i style="mso-font-width:400%;mso-text-raise:18" hidden>&#8202;&#8202;&#8202;&#8202;</i><![endif]--></span
+              ><span
+                style="max-width:100%;display:inline-block;line-height:120%;mso-padding-alt:0px;mso-text-raise:9px"
+                >認証してログイン</span
+              ><span
+                ><!--[if mso]><i style="mso-font-width:400%" hidden>&#8202;&#8202;&#8202;&#8202;&#8203;</i><![endif]--></span
+              ></a
+            >
+            <p
+              style="font-size:16px;line-height:1.6;margin-bottom:16px;margin-top:16px;font-weight:300;margin:10px 0 30px 0">
+              2022年1月1日 09:00<!-- -->まで有効
+            </p>
+            <p
+              style="font-size:16px;line-height:1.6;margin-bottom:16px;margin-top:16px;font-weight:300;margin:30px 0 10px 0">
+              上記のボタンで正常に認証ができない場合は、以下のURLをコピーしブラウザで開くことでご利用いただけます。
+            </p>
+            <a
+              href="http://localhost:3000/mail-change"
+              style="color:#000;text-decoration-line:none;font-weight:bold"
+              target="_blank"
+              >http://localhost:3000/mail-change</a
+            >
+            <p
+              style="font-size:16px;line-height:1.6;margin-bottom:16px;margin-top:16px;font-weight:300;margin:30px 0 0 0">
+              ※このURLは一度だけ有効です。有効期限を過ぎた場合、またはURLが開けない場合は、再度認証を行って新しいURLを取得してください。
+            </p>
+            <table
+              align="center"
+              width="100%"
+              border="0"
+              cellpadding="0"
+              cellspacing="0"
+              role="presentation">
+              <tbody>
+                <tr>
+                  <td>
+                    <hr
+                      style="width:100%;border:none;border-top:1px solid #eaeaea;margin-top:60px" />
+                    <p
+                      style="font-size:14px;line-height:1.6;margin-bottom:16px;margin-top:16px;font-weight:300;margin:30px 0 20px 0">
+                      このメールアドレスは送信専用です。ご返信いただきましても、返答できませんのでご了承ください。<br />本メールにお心あたりがない場合は、お手数ですがこのままメールを破棄いただきますようお願いいたします。
+                    </p>
+                    <hr
+                      style="width:100%;border:none;border-top:1px solid #eaeaea;margin-top:30px" />
+                    <p
+                      style="font-size:14px;line-height:1.6;margin-bottom:16px;margin-top:16px;margin:30px 0 20px 0;font-weight:300;color:#000">
+                      まちポ<br /><a
+                        href="http://localhost:3000"
+                        style="color:#000;text-decoration-line:none;text-decoration:underline"
+                        target="_blank"
+                        >http://localhost:3000</a
+                      >
+                    </p>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <!--7--><!--/$-->
+  </body>
+</html>
+"
+`;

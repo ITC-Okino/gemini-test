@@ -1,0 +1,20 @@
+pre-commit:
+  parallel: true
+  commands:
+    check-secrets:
+      run: pnpm secretlint "**/*"
+    biome:
+      glob: "**/*.{ts,tsx}"
+      run: pnpm biome check --error-on-warnings --write {staged_files}
+
+pre-push:
+  parallel: false
+  commands:
+    build:
+      run: pnpm build
+    check:
+      glob: "**/*.{ts,tsx}"
+      run: pnpm check
+    tests:
+      glob: "**/*.test.{ts,tsx}"
+      run: pnpm test:lefthook

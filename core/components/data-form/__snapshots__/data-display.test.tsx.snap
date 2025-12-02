@@ -1,0 +1,203 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`data-display.test.tsx > 全てのフィールドタイプを含む表示フォームのレンダリング 1`] = `
+"<div class="grid gap-5 p-1 w-full">
+    <div class="grid gap-6">
+        <form>
+            <div class="flex justify-between align-top" data-testid="groupField-form">
+                <div class="grid w-full gap-2" data-testid="groupField">
+                    <div class="flex h-8 items-center gap-2"><label class="font-bold peer-disabled:cursor-not-allowed peer-disabled:opacity-70 text-base flex-1" for="groupField">グループフィールド</label></div>
+                    <div class="flex items-center gap-2 break-all">
+                        <div class="flex w-full flex-col py-2 gap-8 border-l pl-4">
+                            <div class="grid w-full gap-2" data-testid="groupField.innerTextField">
+                                <div class="flex h-8 items-center gap-2"><label class="font-bold peer-disabled:cursor-not-allowed peer-disabled:opacity-70 text-base flex-1" for="groupField.innerTextField">グループ内テキスト</label></div>
+                                <div class="flex items-center gap-2 break-all">
+                                    <div></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div><button class="inline-flex items-center justify-center whitespace-nowrap rounded-md text-sm font-semibold ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 !bg-secondary !text-secondary-foreground hover:!bg-secondary/80 h-8 w-8" data-testid="groupField-edit-button"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus size-5">
+                            <path d="M5 12h14"></path>
+                            <path d="M12 5v14"></path>
+                        </svg></button></div>
+            </div>
+        </form>
+        <form>
+            <div class="flex justify-between align-top" data-testid="textField-form">
+                <div class="grid w-full gap-2" data-testid="textField">
+                    <div class="flex h-8 items-center gap-2"><label class="font-bold peer-disabled:cursor-not-allowed peer-disabled:opacity-70 text-base flex-1" for="textField">テキストフィールド</label></div>
+                    <div class="flex items-center gap-2 break-all">
+                        <div>テストテキスト</div>
+                    </div>
+                </div>
+                <div><button class="inline-flex items-center justify-center whitespace-nowrap rounded-md text-sm font-semibold ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 !bg-secondary !text-secondary-foreground hover:!bg-secondary/80 h-8 w-8" data-testid="textField-edit-button"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-pen size-5">
+                            <path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"></path>
+                        </svg></button></div>
+            </div>
+        </form>
+        <form>
+            <div class="flex justify-between align-top" data-testid="emailField-form">
+                <div class="grid w-full gap-2" data-testid="emailField">
+                    <div class="flex h-8 items-center gap-2"><label class="font-bold peer-disabled:cursor-not-allowed peer-disabled:opacity-70 text-base flex-1" for="emailField">メールフィールド</label></div>
+                    <div class="flex items-center gap-2 break-all">
+                        <div>test@example.com</div>
+                    </div>
+                </div>
+                <div><button class="inline-flex items-center justify-center whitespace-nowrap rounded-md text-sm font-semibold ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 !bg-secondary !text-secondary-foreground hover:!bg-secondary/80 h-8 w-8" data-testid="emailField-edit-button"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-pen size-5">
+                            <path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"></path>
+                        </svg></button></div>
+            </div>
+        </form>
+        <form>
+            <div class="flex justify-between align-top" data-testid="numberField-form">
+                <div class="grid w-full gap-2" data-testid="numberField">
+                    <div class="flex h-8 items-center gap-2"><label class="font-bold peer-disabled:cursor-not-allowed peer-disabled:opacity-70 text-base flex-1" for="numberField">数値フィールド</label></div>
+                    <div class="flex items-center gap-2 break-all">
+                        <div>50</div>
+                    </div>
+                </div>
+                <div><button class="inline-flex items-center justify-center whitespace-nowrap rounded-md text-sm font-semibold ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 !bg-secondary !text-secondary-foreground hover:!bg-secondary/80 h-8 w-8" data-testid="numberField-edit-button"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-pen size-5">
+                            <path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"></path>
+                        </svg></button></div>
+            </div>
+        </form>
+        <form>
+            <div class="flex justify-between align-top" data-testid="textareaField-form">
+                <div class="grid w-full gap-2" data-testid="textareaField">
+                    <div class="flex h-8 items-center gap-2"><label class="font-bold peer-disabled:cursor-not-allowed peer-disabled:opacity-70 text-base flex-1" for="textareaField">テキストエリア</label></div>
+                    <div class="flex items-center gap-2 break-all">
+                        <div class="whitespace-pre-wrap"></div>
+                    </div>
+                </div>
+                <div><button class="inline-flex items-center justify-center whitespace-nowrap rounded-md text-sm font-semibold ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 !bg-secondary !text-secondary-foreground hover:!bg-secondary/80 h-8 w-8" data-testid="textareaField-edit-button"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus size-5">
+                            <path d="M5 12h14"></path>
+                            <path d="M12 5v14"></path>
+                        </svg></button></div>
+            </div>
+        </form>
+        <form>
+            <div class="flex justify-between align-top" data-testid="selectField-form">
+                <div class="grid w-full gap-2" data-testid="selectField">
+                    <div class="flex h-8 items-center gap-2"><label class="font-bold peer-disabled:cursor-not-allowed peer-disabled:opacity-70 text-base flex-1" for="selectField">セレクトフィールド</label></div>
+                    <div class="flex items-center gap-2 break-all">
+                        <div>1</div>
+                    </div>
+                </div>
+                <div><button class="inline-flex items-center justify-center whitespace-nowrap rounded-md text-sm font-semibold ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 !bg-secondary !text-secondary-foreground hover:!bg-secondary/80 h-8 w-8" data-testid="selectField-edit-button"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-pen size-5">
+                            <path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"></path>
+                        </svg></button></div>
+            </div>
+        </form>
+        <form>
+            <div class="flex justify-between align-top" data-testid="multiSelectField-form">
+                <div><button class="inline-flex items-center justify-center whitespace-nowrap rounded-md text-sm font-semibold ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 !bg-secondary !text-secondary-foreground hover:!bg-secondary/80 h-8 w-8" data-testid="multiSelectField-edit-button"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-pen size-5">
+                            <path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"></path>
+                        </svg></button></div>
+            </div>
+        </form>
+        <form>
+            <div class="flex justify-between align-top" data-testid="radioField-form">
+                <div class="grid w-full gap-2" data-testid="radioField">
+                    <div class="flex h-8 items-center gap-2"><label class="font-bold peer-disabled:cursor-not-allowed peer-disabled:opacity-70 text-base flex-1" for="radioField">ラジオフィールド</label></div>
+                    <div class="flex items-center gap-2 break-all">
+                        <div>1</div>
+                    </div>
+                </div>
+                <div><button class="inline-flex items-center justify-center whitespace-nowrap rounded-md text-sm font-semibold ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 !bg-secondary !text-secondary-foreground hover:!bg-secondary/80 h-8 w-8" data-testid="radioField-edit-button"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-pen size-5">
+                            <path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"></path>
+                        </svg></button></div>
+            </div>
+        </form>
+        <form>
+            <div class="flex justify-between align-top" data-testid="dateField-form">
+                <div class="grid w-full gap-2" data-testid="dateField">
+                    <div class="flex h-8 items-center gap-2"><label class="font-bold peer-disabled:cursor-not-allowed peer-disabled:opacity-70 text-base flex-1" for="dateField">日付フィールド</label></div>
+                    <div class="flex items-center gap-2 break-all">
+                        <div id="dateField">2024年3月20日</div>
+                    </div>
+                </div>
+                <div><button class="inline-flex items-center justify-center whitespace-nowrap rounded-md text-sm font-semibold ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 !bg-secondary !text-secondary-foreground hover:!bg-secondary/80 h-8 w-8" data-testid="dateField-edit-button"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-pen size-5">
+                            <path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"></path>
+                        </svg></button></div>
+            </div>
+        </form>
+        <form>
+            <div class="flex justify-between align-top" data-testid="ymdField-form">
+                <div class="grid w-full gap-2" data-testid="ymdField">
+                    <div class="flex h-8 items-center gap-2"><label class="font-bold peer-disabled:cursor-not-allowed peer-disabled:opacity-70 text-base flex-1" for="ymdField.year">年月日フィールド</label></div>
+                    <div class="flex items-center gap-2 break-all">
+                        <div id="ymdField"></div>
+                    </div>
+                </div>
+                <div><button class="inline-flex items-center justify-center whitespace-nowrap rounded-md text-sm font-semibold ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 !bg-secondary !text-secondary-foreground hover:!bg-secondary/80 h-8 w-8" data-testid="ymdField-edit-button"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus size-5">
+                            <path d="M5 12h14"></path>
+                            <path d="M12 5v14"></path>
+                        </svg></button></div>
+            </div>
+        </form>
+        <form>
+            <div class="flex justify-between align-top" data-testid="checkboxField-form">
+                <div class="grid w-full gap-2" data-testid="checkboxField">
+                    <div class="flex h-8 items-center gap-2"><label class="font-bold peer-disabled:cursor-not-allowed peer-disabled:opacity-70 text-base flex-1" for="checkboxField">チェックボックス</label></div>
+                    <div class="flex items-center gap-2 break-all">
+                        <div>true</div>
+                    </div>
+                </div>
+                <div><button class="inline-flex items-center justify-center whitespace-nowrap rounded-md text-sm font-semibold ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 !bg-secondary !text-secondary-foreground hover:!bg-secondary/80 h-8 w-8" data-testid="checkboxField-edit-button"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-pen size-5">
+                            <path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"></path>
+                        </svg></button></div>
+            </div>
+        </form>
+        <form>
+            <div class="flex justify-between align-top" data-testid="addressField-form">
+                <div><button class="inline-flex items-center justify-center whitespace-nowrap rounded-md text-sm font-semibold ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 !bg-secondary !text-secondary-foreground hover:!bg-secondary/80 h-8 w-8" data-testid="addressField-edit-button"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-pen size-5">
+                            <path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"></path>
+                        </svg></button></div>
+            </div>
+        </form>
+        <form>
+            <div class="flex justify-between align-top" data-testid="simpleArrayField-form">
+                <div class="grid w-full gap-2" data-testid="simpleArrayField">
+                    <div class="flex h-8 items-center gap-2"><label class="font-bold peer-disabled:cursor-not-allowed peer-disabled:opacity-70 text-base flex-1" for="simpleArrayField">シンプル配列</label></div>
+                    <div class="flex items-center gap-2 break-all">
+                        <div class="grid-col grid w-full gap-2">
+                            <div class="grid-col grid gap-2"></div>
+                        </div>
+                    </div>
+                </div>
+                <div><button class="inline-flex items-center justify-center whitespace-nowrap rounded-md text-sm font-semibold ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 !bg-secondary !text-secondary-foreground hover:!bg-secondary/80 h-8 w-8" data-testid="simpleArrayField-edit-button"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus size-5">
+                            <path d="M5 12h14"></path>
+                            <path d="M12 5v14"></path>
+                        </svg></button></div>
+            </div>
+        </form>
+        <div class="grid w-full gap-2" data-testid="displayField">
+            <div class="flex h-8 items-center gap-2"><label class="font-bold peer-disabled:cursor-not-allowed peer-disabled:opacity-70 text-base flex-1" for="displayField">表示専用フィールド</label></div>
+            <div class="flex items-center gap-2 break-all">
+                <div></div>
+            </div>
+        </div>
+    </div>
+</div>"
+`;
+
+exports[`data-display.test.tsx > 読み取り専用モードでのレンダリング 1`] = `
+"<div class="grid gap-5 p-1 w-full">
+    <div class="grid gap-6">
+        <div class="grid w-full gap-2" data-testid="textField">
+            <div class="flex h-8 items-center gap-2"><label class="font-bold peer-disabled:cursor-not-allowed peer-disabled:opacity-70 text-base flex-1" for="textField">テキストフィールド</label></div>
+            <div class="flex items-center gap-2 break-all">
+                <div>テストテキスト</div>
+            </div>
+        </div>
+        <div class="grid w-full gap-2" data-testid="emailField">
+            <div class="flex h-8 items-center gap-2"><label class="font-bold peer-disabled:cursor-not-allowed peer-disabled:opacity-70 text-base flex-1" for="emailField">メールフィールド</label></div>
+            <div class="flex items-center gap-2 break-all">
+                <div>test@example.com</div>
+            </div>
+        </div>
+    </div>
+</div>"
+`;

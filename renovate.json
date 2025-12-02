@@ -1,0 +1,17 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": [
+    "config:recommended",
+    ":maintainLockFilesWeekly",
+    "group:allNonMajor",
+    "schedule:earlyMondays"
+  ],
+  "dependencyDashboard": true,
+  "postUpdateOptions": ["yarnDedupeFewer"],
+  "prHourlyLimit": 10,
+  "baseBranches": ["main"],
+  "timezone": "Asia/Tokyo",
+  "ignorePaths": ["Dockerfile", "docker-compose.yml"],
+  "reviewers": ["mitsuru-okura"],
+  "ignoreDeps": ["papaparse"]
+}

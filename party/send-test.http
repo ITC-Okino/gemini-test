@@ -1,0 +1,9 @@
+POST http://localhost:1999/party/eh37e4817bpnm0zrmbd7ol52
+
+{
+  "type": "PAYMENT",
+  "data": {
+    "paymentType": "CPM",
+		"result": "FAILED"
+  }
+}

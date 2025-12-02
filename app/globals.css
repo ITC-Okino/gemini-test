@@ -1,0 +1,89 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 0 0% 9%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 9%;
+    --primary: 0 0% 15%;
+    --primary-foreground: 0 0% 100%;
+    --primary-hover: 215 25% 27%;
+    --secondary: 0 0% 96%;
+    --secondary-foreground: 0 0% 32%;
+    --muted: 0 0% 96%;
+    --muted-foreground: 0 0% 64%;
+    --accent: 0 0% 98%;
+    --accent-foreground: 12 6% 15%;
+    --destructive: 0 72% 51%;
+    --destructive-hover: 0 74% 42%;
+    --destructive-foreground: 0 0% 100%;
+    --success: 141 84% 93%;
+    --success-hover: 141 79% 85%;
+    --success-foreground: 142 72% 29%;
+    --border: 0 0% 83%;
+    --input: 0 0% 83%;
+    --ring: 221 83% 53%;
+    --radius: 0.5rem;
+    --chart-1: 12 76% 61%;
+    --chart-2: 173 58% 39%;
+    --chart-3: 197 37% 24%;
+    --chart-4: 43 74% 66%;
+    --chart-5: 27 87% 67%;
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  /* 一般利用者向けのカラーテーマ */
+  [data-theme="user"] {
+    --background: 0 0% 100%;
+    --foreground: 0 0% 9%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 9%;
+    --primary: 126 67% 40%;
+    --primary-foreground: 0 0% 100%;
+    --primary-hover: 126 67% 29%;
+    --secondary: 124 74% 93%;
+    --secondary-foreground: 126 64% 29%;
+    --muted: 0 0% 96%;
+    --muted-foreground: 0 0% 45%;
+    --accent: 120 65% 97%;
+    --accent-foreground: 126 56% 24%;
+    --destructive: 0 72% 51%;
+    --destructive-hover: 0 74% 42%;
+    --destructive-foreground: 0 0% 100%;
+    --success: 141 84% 93%;
+    --success-hover: 141 79% 85%;
+    --success-foreground: 142 72% 29%;
+    --border: 0 0% 83%;
+    --input: 0 0% 83%;
+    --ring: 221 83% 53%;
+    --radius: 0.5rem;
+    --chart-1: 131 31% 54%;
+    --chart-2: 167 47% 56%;
+    --chart-3: 86 82% 72%;
+    --chart-4: 44 82% 72%;
+    --chart-5: 42 100% 47%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}

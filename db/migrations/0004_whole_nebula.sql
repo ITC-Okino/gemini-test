@@ -1,0 +1,1 @@
+ALTER TABLE `UserAccount` ADD `pointUsagePreference` text DEFAULT 'USE' NOT NULL;

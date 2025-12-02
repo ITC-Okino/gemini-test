@@ -1,0 +1,1 @@
+ALTER TABLE `ContentsInformation` ADD `linkUrl` text;

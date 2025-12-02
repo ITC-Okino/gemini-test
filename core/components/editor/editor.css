@@ -1,0 +1,93 @@
+/* .prose p {
+  margin-bottom: 0.25em;
+  margin-top: 0.25em;
+}
+
+.prose li {
+  margin-top: 0.2em;
+  margin-bottom: 0.2em;
+}
+
+.prose h1,
+.prose h2,
+.prose h3,
+.prose h4,
+.prose h5 {
+  margin-top: 0.25em;
+  margin-bottom: 0.25em;
+} */
+
+.prose {
+  word-break: break-all;
+  max-width: none;
+}
+
+.prose p,
+.prose h1,
+.prose h2,
+.prose h3,
+.prose h4,
+.prose h5 {
+  margin-bottom: 16px;
+}
+
+.prose p {
+  font-size: 16px;
+  line-height: 175%;
+  font-weight: 300;
+}
+
+.prose h1 {
+  font-size: 28px;
+  line-height: 175%;
+  font-weight: 600;
+}
+
+.prose h2 {
+  font-size: 24px;
+  line-height: 175%;
+  font-weight: 600;
+}
+
+.prose h3 {
+  font-size: 20px;
+  line-height: 175%;
+  font-weight: 600;
+}
+
+.prose h4 {
+  font-size: 18px;
+  line-height: 175%;
+  font-weight: 600;
+}
+
+.prose h5 {
+  font-size: 16px;
+  line-height: 175%;
+  font-weight: 600;
+}
+
+.prose a {
+  text-decoration: underline;
+  color: #067441;
+}
+
+/* Placeholder (at the top) */
+.ProseMirror p.is-editor-empty:first-child::before {
+  content: attr(data-placeholder);
+  float: left;
+  color: #adb5bd;
+  pointer-events: none;
+  height: 0;
+}
+
+/* Youtubeを横幅100%で表示するために必要 */
+.prose div[data-youtube-video] {
+  padding-bottom: 56.25%;
+  position: relative;
+}
+
+/* Youtubeを横幅100%で表示するために必要 */
+.prose iframe {
+  position: absolute;
+}

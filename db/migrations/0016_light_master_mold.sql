@@ -1,0 +1,1 @@
+ALTER TABLE `ContentsProcess` ADD `iconUrl` text;

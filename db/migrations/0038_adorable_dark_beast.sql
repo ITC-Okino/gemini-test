@@ -1,0 +1,1 @@
+ALTER TABLE `PointRewardUsage` ADD `merchantStoreName` text;

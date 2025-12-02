@@ -1,0 +1,1 @@
+ALTER TABLE `PaymentPeriodicMerchantSettlements` ADD `isManual` integer DEFAULT false NOT NULL;
